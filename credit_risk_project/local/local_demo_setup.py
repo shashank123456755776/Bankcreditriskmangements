@@ -39,3 +39,7 @@ for i in range(1, 1001):
 conn.commit()
 conn.close()
 print("✅ Dummy database created")
+
+#run by command python local_demo_setup.py
+
+#yeha python cur.execute ko run karga automatically ni hota
